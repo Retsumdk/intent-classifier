@@ -122,6 +122,10 @@ Thirty-one cover the classifier — evidence, negation, overlap, ambiguity,
 custom lexicons, the CLI — including a labelled sample that fails if the default
 lexicon drifts into overlap.
 
+## Canonical hashing — the original helper
+
+Everything below describes `intent_classifier.py`, unchanged since it shipped.
+
 A complete, tested building block for the Retsumdk ecosystem. Small surface, explicit behavior, zero hidden state — reviewed in minutes, trusted in production.
 
 ## Features
